@@ -17,12 +17,10 @@ This wiki contains all the information you need to get started with **CodeWise R
 ## About CodeWise Reviewer
 
 **CodeWise Reviewer** is an AI-powered tool designed to automate code reviews. It integrates with GitHub to analyze Pull Requests and provide actionable feedback on code quality, bugs, and best practices.
-```
 
 ---
 
 #### **Getting Started**
-```markdown
 # Getting Started
 
 Follow these steps to set up and use **CodeWise Reviewer**.
@@ -64,12 +62,12 @@ python -m reviewer.main
 ## 🧪 Testing
 
 To test the application locally, ensure you have a GitHub repository with open Pull Requests. The application will automatically fetch the next PR and post comments.
-```
+
 
 ---
 
 #### **Features**
-```markdown
+
 # Features
 
 **CodeWise Reviewer** offers the following features:
@@ -88,12 +86,10 @@ To test the application locally, ensure you have a GitHub repository with open P
 
 4. **Customizable**
    - Modify prompts and rules to suit your project's needs.
-```
+
 
 ---
 
-#### **Architecture**
-```markdown
 # Architecture
 
 The **CodeWise Reviewer** is built with the following components:
@@ -113,12 +109,10 @@ The **CodeWise Reviewer** is built with the following components:
 4. **Environment Variables**
    - `GROQ_API_KEY`: API key for Groq.
    - `GITHUB_TOKEN`: Personal access token for GitHub.
-```
+
 
 ---
 
-#### **FAQ**
-```markdown
 # FAQ
 
 ### 1. What is CodeWise Reviewer?
@@ -129,6 +123,7 @@ Currently, it supports Python and can be extended to support other languages lik
 
 ### 3. How do I set up the environment variables?
 Create a `.env` file in the root directory with the following content:
+
 ```plaintext
 GROQ_API_KEY=your_groq_api_key
 GITHUB_TOKEN=your_github_token

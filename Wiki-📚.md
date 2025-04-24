@@ -130,4 +130,4 @@ GITHUB_TOKEN=your_github_token
 ```
 
 ### 4. How do I contribute?
-Check out the [CONTRIBUTING.md](../CONTRIBUTING.md) file for detailed guidelines.
+Check out the [CONTRIBUTING.md](./CONTRIBUTING.md) file for detailed guidelines.
